@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Encuentro de Fe — Evento</title>
+  <meta name="description" content="Invitación al Encuentro de Fe: celebración, reflexión y comunidad." />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind config (colores y tipografías personalizados)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sacred: '#2B6CB0',
+            accent: '#F6AD55'
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Pequeños ajustes estéticos */
+    .glass {
+      background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-white via-gray-50 to-gray-100 text-gray-800 antialiased">
+  <main class="max-w-4xl mx-auto px-6 py-16">
+    <header class="flex items-center justify-between mb-12">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-serif text-slate-900">Encuentro de Fe 2025</h1>
+        <p class="mt-2 text-sm text-slate-600">Un espacio de celebración, reflexión y comunidad</p>
+      </div>
+      <div class="text-right">
+        <p class="text-sm text-slate-500">Sábado, 14 de Diciembre · 4:00 PM</p>
+        <p class="text-sm text-slate-500">Iglesia Central — Av. Ejemplo 123</p>
+      </div>
+    </header>
+
+    <section class="relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div class="p-8 glass rounded-2xl shadow-xl">
+        <h2 class="text-2xl font-serif mb-2">Bienvenidos</h2>
+        <p class="text-sm text-slate-600 mb-6">Te invitamos a ser parte de una tarde de alabanza, mensaje y comunidad. Trae a tu familia y amigos — habrá espacio para niños y actividades paralelas.</p>
+
+        <ul class="space-y-3 text-sm text-slate-700">
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 mt-1 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c.923 0 2.1.93 2 2-.1 1.07-1.077 2-2 2s-1.9-.93-2-2c-.1-1.07 1.077-2 2-2zM6 6v12M18 6v12"/></svg>
+            <span><strong class="font-medium">Música en vivo</strong> y alabanza contemporánea</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 mt-1 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7v10M16 7v10M3 11h18"/></svg>
+            <span><strong class="font-medium">Oración colectiva</strong> y tiempo de reflexión</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 mt-1 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16M8 8h8M8 16h8"/></svg>
+            <span><strong class="font-medium">Cierre</strong> con un mensaje especial</span>
+          </li>
+        </ul>
+
+        <!-- Botón principal que redirige a otro sitio. Cambia el href en data-href o directamente en el atributo `data-href`. -->
+        <div class="mt-8">
+          <a id="cta-button" data-href="https://ejemplo.com" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-6 py-3 rounded-full font-medium shadow-md transition-transform transform hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent bg-white">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            <span class="text-sm">Ir al sitio del evento</span>
+          </a>
+          <p class="mt-2 text-xs text-slate-500">(Se abrirá en una nueva pestaña)</p>
+        </div>
+      </div>
+
+      <aside class="order-first md:order-last p-6 rounded-2xl bg-gradient-to-tr from-slate-50 to-white shadow-lg">
+        <div class="rounded-xl overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=60" alt="Reunión de personas" class="w-full h-64 object-cover">
+        </div>
+        <div class="mt-6">
+          <h3 class="font-semibold">Programa</h3>
+          <ol class="mt-3 text-sm text-slate-700 space-y-2">
+            <li><strong>4:00 PM</strong> — Bienvenida y alabanza</li>
+            <li><strong>5:00 PM</strong> — Mensaje central</li>
+            <li><strong>6:00 PM</strong> — Oración y testimonios</li>
+            <li><strong>6:45 PM</strong> — Cierre y despedida</li>
+          </ol>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="mt-12 text-center text-sm text-slate-500">
+      <p>Contacto: <a href="mailto:info@iglesiaejemplo.org" class="underline">info@iglesiaejemplo.org</a> · Síguenos en redes para más detalles</p>
+    </footer>
+  </main>
+
+  <script>
+    // Script sencillo para redirigir usando el atributo data-href — así queda fácil de cambiar.
+    document.getElementById('cta-button').addEventListener('click', function (e) {
+      e.preventDefault();
+      const url = this.getAttribute('data-href') || this.href || 'https://ejemplo.com';
+      // Abre en nueva pestaña (ya tiene target)
+      window.open(url, '_blank', 'noopener');
+    });
+
+    // Nota: cambia el valor de data-href en el elemento <a id="cta-button"> para apuntar al sitio real.
+  </script>
+</body>
+</html>
